@@ -1,0 +1,38 @@
+/* Risk level color classes used across components */
+.badge-safe      { background: #dcfce7; color: #14532d; }
+.badge-watch     { background: #fef9c3; color: #713f12; }
+.badge-warning   { background: #ffedd5; color: #7c2d12; }
+.badge-emergency { background: #fee2e2; color: #7f1d1d; }
+
+.risk-badge {
+  display: inline-block; padding: 0.3rem 0.9rem;
+  border-radius: 9999px; font-weight: 600; font-size: 0.875rem;
+}
+
+.risk-score-card {
+  background: white; border-radius: var(--radius);
+  padding: 1.5rem; box-shadow: var(--shadow);
+  text-align: center;
+}
+.score-number { font-size: 2.5rem; font-weight: 700; color: #1e293b; margin: 0.5rem 0; }
+
+.alert-card {
+  display: flex; gap: 0.75rem; padding: 1rem;
+  border-radius: var(--radius); margin-bottom: 0.75rem;
+  border-left: 4px solid;
+}
+.alert-safe      { border-color: var(--color-safe);      background: #f0fdf4; }
+.alert-watch     { border-color: var(--color-watch);     background: #fefce8; }
+.alert-warning   { border-color: var(--color-warning);   background: #fff7ed; }
+.alert-emergency { border-color: var(--color-emergency); background: #fef2f2; }
+
+.data-source-panel {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem; margin-top: 1rem;
+}
+.source-item {
+  background: white; border-radius: var(--radius);
+  padding: 1rem; box-shadow: var(--shadow);
+  display: flex; flex-direction: column; gap: 0.25rem;
+}
+.source-item strong { font-size: 1.25rem; color: #1a56db; }

@@ -1,0 +1,21 @@
+/* Leaflet map container overrides */
+#flood-map { width: 100%; height: calc(100vh - 120px); border-radius: var(--radius); }
+
+.leaflet-control-attribution { display: none; }
+
+.map-legend {
+  position: absolute; bottom: 2rem; left: 1rem; z-index: 1000;
+  background: white; border-radius: var(--radius);
+  padding: 0.75rem 1rem; box-shadow: var(--shadow);
+  font-size: 0.8rem;
+}
+.legend-item { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem; }
+.legend-item span { width: 14px; height: 14px; border-radius: 3px; display: inline-block; }
+
+.location-search {
+  position: absolute; top: 1rem; left: 50%; transform: translateX(-50%);
+  z-index: 1000; width: 280px;
+  padding: 0.6rem 1rem; border-radius: 9999px;
+  border: 1px solid #e2e8f0; box-shadow: var(--shadow);
+  font-size: 0.9rem; font-family: var(--font-body);
+}

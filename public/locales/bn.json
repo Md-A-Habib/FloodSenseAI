@@ -1,0 +1,19 @@
+{
+  "app_name": "FloodSense AI",
+  "nav_home": "হোম",
+  "nav_map": "মানচিত্র",
+  "nav_dashboard": "ড্যাশবোর্ড",
+  "nav_alerts": "সতর্কতা",
+  "nav_evacuation": "সরিয়ে নেওয়া",
+  "nav_history": "ইতিহাস",
+  "nav_settings": "সেটিংস",
+  "risk_safe": "নিরাপদ",
+  "risk_watch": "সতর্ক থাকুন",
+  "risk_warning": "সতর্কতা",
+  "risk_emergency": "জরুরি অবস্থা",
+  "risk_score": "বন্যার ঝুঁকি স্কোর",
+  "forecast_72h": "৭২ ঘণ্টার পূর্বাভাস",
+  "sms_register": "এসএমএস সতর্কতার জন্য নিবন্ধন করুন",
+  "offline_notice": "অফলাইন মোড — ক্যাশ করা ডেটা দেখানো হচ্ছে",
+  "language": "ভাষা"
+}

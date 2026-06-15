@@ -1,0 +1,14 @@
+/* Bengali script font loading and rendering */
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;700&display=swap');
+
+:lang(bn), [lang="bn"] {
+  font-family: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+  line-height: 1.8; /* Bengali script needs more vertical space */
+}
+
+/* Ensure Bengali digits render correctly in risk scores */
+.risk-score-bengali {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-feature-settings: 'lnum';
+}

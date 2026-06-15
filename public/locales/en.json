@@ -1,0 +1,19 @@
+{
+  "app_name": "FloodSense AI",
+  "nav_home": "Home",
+  "nav_map": "Map",
+  "nav_dashboard": "Dashboard",
+  "nav_alerts": "Alerts",
+  "nav_evacuation": "Evacuation",
+  "nav_history": "History",
+  "nav_settings": "Settings",
+  "risk_safe": "Safe",
+  "risk_watch": "Watch",
+  "risk_warning": "Warning",
+  "risk_emergency": "Emergency",
+  "risk_score": "Flood Risk Score",
+  "forecast_72h": "72-Hour Forecast",
+  "sms_register": "Register for SMS Alerts",
+  "offline_notice": "Offline mode — showing cached data",
+  "language": "Language"
+}
